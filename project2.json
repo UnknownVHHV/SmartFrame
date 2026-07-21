@@ -31,37 +31,31 @@
       }
     },
 "ESP32_ILI9488_TFT3_5": {
-"version": "2.3.1",
+"version": "2.3.2",
 "summary": {
-  "en": "Improved Wi-Fi recovery, local mode behavior and interface responsiveness with additional stability fixes.",
-  "ru": "Улучшены восстановление Wi-Fi, работа локального режима и отзывчивость интерфейса, а также повышена стабильность."
+  "en": "Reduced power consumption, optimized interface rendering and improved memory efficiency.",
+  "ru": "Снижено энергопотребление, оптимизирована отрисовка интерфейса и повышена эффективность использования памяти."
 },
 "notes": {
   "en": [
-    "Maximum Night Power Saving now activates 60 seconds after night mode starts.",
-    "Local-only screen now appears after 5 minutes without Wi-Fi.",
-    "Unknown time is no longer displayed as \"--:--\".",
-    "Weather updates automatically resume after Wi-Fi reconnects.",
-    "Wi-Fi roaming is disabled on the Device Info and Control pages.",
-    "Expanded touch area for the Check and Install/Idle buttons.",
-    "Local weather, sensor values and time update without full screen redraws.",
-    "Improved OTA security with strict TLS validation.",
-    "Battery protection now uses raw voltage while the interface displays a filtered value.",
-    "Additional stability improvements and bug fixes."
+    "The ILI9488 display now automatically enters Sleep Mode before ESP32 Deep Sleep.",
+    "Top status indicators are now redrawn only when their values change.",
+    "The Local-only screen now updates only changed information instead of redrawing the entire content area.",
+    "Reduced temporary String allocations to improve memory efficiency.",
+    "Optimized TFT rendering to reduce unnecessary screen updates.",
+    "Improved overall interface responsiveness.",
+    "Additional performance optimizations and stability improvements."
   ],
   "ru": [
-    "Maximum Night Power Saving теперь включается через 60 секунд после начала ночного режима.",
-    "Локальный экран автоматически отображается через 5 минут после потери Wi-Fi.",
-    "Неизвестное время больше не отображается как «--:--».",
-    "После восстановления Wi-Fi обновление погоды запускается автоматически.",
-    "Роуминг Wi-Fi отключён на страницах Device Info и Control.",
-    "Увеличена область нажатия кнопок Check и Install/Idle.",
-    "Локальная погода, данные датчиков и время обновляются без полной перерисовки экрана.",
-    "Повышена безопасность OTA-обновлений благодаря строгой проверке TLS.",
-    "Защита аккумулятора теперь использует реальное напряжение, а интерфейс отображает сглаженное значение.",
-    "Исправлены прочие ошибки и повышена общая стабильность работы."
+    "Дисплей ILI9488 теперь автоматически переводится в режим сна перед переходом ESP32 в Deep Sleep.",
+    "Верхние статусные индикаторы теперь перерисовываются только при изменении своих значений.",
+    "Экран Local-only теперь обновляет только изменившиеся данные вместо полной перерисовки области.",
+    "Уменьшено количество временных объектов String для более эффективного использования памяти.",
+    "Оптимизирована отрисовка TFT-дисплея для уменьшения количества лишних обновлений экрана.",
+    "Повышена отзывчивость интерфейса.",
+    "Выполнены дополнительные оптимизации производительности и повышена общая стабильность работы."
   ]
-  },
+},
   "build": {
     "chipFamily": "ESP32",
     "path": "https://unknownvhhv.github.io/SmartFrame/bin/esp32-ili9488_tft3.5/firmware.bin"
