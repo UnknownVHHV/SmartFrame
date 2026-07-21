@@ -31,33 +31,35 @@
       }
     },
 "ESP32_ILI9488_TFT3_5": {
-"version": "2.3.0",
+"version": "2.3.1",
 "summary": {
-  "en": "Added Maximum Night Power Saving mode, improved update security and increased overall system reliability.",
-  "ru": "Добавлен режим Maximum Night Power Saving, улучшена безопасность обновлений и повышена общая надёжность системы."
+  "en": "Improved Wi-Fi recovery, local mode behavior and interface responsiveness with additional stability fixes.",
+  "ru": "Улучшены восстановление Wi-Fi, работа локального режима и отзывчивость интерфейса, а также повышена стабильность."
 },
 "notes": {
   "en": [
-    "Added Maximum Night Power Saving mode with automatic deep sleep during configured night hours.",
-    "Device can now wake up using the ESP32 RTC timer and resume normal operation automatically.",
-    "Night power-saving activation is blocked when time synchronization is unavailable or battery is critical.",
-    "OTA manifest and firmware downloads now require strict TLS validation and reject insecure redirects.",
-    "Battery protection logic now uses raw voltage readings while the interface continues to display filtered values.",
-    "Improved handling of touch calibration data and added recovery for corrupted calibration files.",
-    "Expanded icon storage capacity and improved internal error handling.",
-    "Improved stability of timers, file system initialization and configuration storage.",
-    "Removed remaining legacy components and performed additional reliability improvements."
+    "Maximum Night Power Saving now activates 60 seconds after night mode starts.",
+    "Local-only screen now appears after 5 minutes without Wi-Fi.",
+    "Unknown time is no longer displayed as \"--:--\".",
+    "Weather updates automatically resume after Wi-Fi reconnects.",
+    "Wi-Fi roaming is disabled on the Device Info and Control pages.",
+    "Expanded touch area for the Check and Install/Idle buttons.",
+    "Local weather, sensor values and time update without full screen redraws.",
+    "Improved OTA security with strict TLS validation.",
+    "Battery protection now uses raw voltage while the interface displays a filtered value.",
+    "Additional stability improvements and bug fixes."
   ],
   "ru": [
-    "Добавлен режим Maximum Night Power Saving с автоматическим переходом в deep sleep в заданные ночные часы.",
-    "Устройство теперь может просыпаться по RTC-таймеру ESP32 и автоматически возвращаться к обычной работе.",
-    "Включение ночного энергосбережения блокируется при отсутствии синхронизации времени или критическом заряде батареи.",
-    "OTA-манифест и загрузка прошивки теперь используют строгую TLS-проверку и отклоняют небезопасные редиректы.",
-    "Логика защиты батареи переведена на сырые значения напряжения, при этом интерфейс продолжает показывать сглаженные данные.",
-    "Улучшена обработка данных калибровки сенсора и добавлено восстановление при повреждении файла калибровки.",
-    "Увеличен внутренний буфер иконок и улучшена обработка ошибок.",
-    "Повышена стабильность работы таймеров, файловой системы и хранения настроек.",
-    "Удалены оставшиеся устаревшие компоненты и выполнены дополнительные улучшения надёжности."
+    "Maximum Night Power Saving теперь включается через 60 секунд после начала ночного режима.",
+    "Локальный экран автоматически отображается через 5 минут после потери Wi-Fi.",
+    "Неизвестное время больше не отображается как «--:--».",
+    "После восстановления Wi-Fi обновление погоды запускается автоматически.",
+    "Роуминг Wi-Fi отключён на страницах Device Info и Control.",
+    "Увеличена область нажатия кнопок Check и Install/Idle.",
+    "Локальная погода, данные датчиков и время обновляются без полной перерисовки экрана.",
+    "Повышена безопасность OTA-обновлений благодаря строгой проверке TLS.",
+    "Защита аккумулятора теперь использует реальное напряжение, а интерфейс отображает сглаженное значение.",
+    "Исправлены прочие ошибки и повышена общая стабильность работы."
   ]
   },
   "build": {
