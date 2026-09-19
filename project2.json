@@ -30,30 +30,28 @@
         "path": "https://raw.githubusercontent.com/UnknownVHHV/SmartFrame/main/bin/esp8266/firmware_tft4.bin"
       }
     },
-"ESP32_ILI9488_TFT3_5": {
-"version": "2.3.2",
+"ESP32_ILI9488_TFT4": {
+"version": "3.0.0",
 "summary": {
-  "en": "Reduced power consumption, optimized interface rendering and improved memory efficiency.",
-  "ru": "Снижено энергопотребление, оптимизирована отрисовка интерфейса и повышена эффективность использования памяти."
+  "en": "Major V3 update with a new 4.0-inch display, improved touch experience, new environmental sensors and additional temperature monitoring.",
+  "ru": "Крупное обновление V3 с новым 4-дюймовым дисплеем, улучшенной работой тачскрина, новыми датчиками окружающей среды и дополнительным контролем температуры."
 },
 "notes": {
   "en": [
-    "The ILI9488 display now automatically enters Sleep Mode before ESP32 Deep Sleep.",
-    "Top status indicators are now redrawn only when their values change.",
-    "The Local-only screen now updates only changed information instead of redrawing the entire content area.",
-    "Reduced temporary String allocations to improve memory efficiency.",
-    "Optimized TFT rendering to reduce unnecessary screen updates.",
-    "Improved overall interface responsiveness.",
-    "Additional performance optimizations and stability improvements."
+    "Upgraded to a larger 4.0-inch 480×320 ILI9488 display with a redesigned interface.",
+    "Improved touch functionality with more reliable touch detection and support for hardware touch interrupts.",
+    "Replaced the BME280 with separate AHT20 and BMP280 sensors for temperature, humidity and air pressure measurements.",
+    "Added internal enclosure temperature monitoring using a 10K NTC thermistor.",
+    "Added power control for the light sensor to reduce unnecessary energy consumption.",
+    "Retained and further integrated the existing battery-saving and sleep optimizations for improved efficiency."
   ],
   "ru": [
-    "Дисплей ILI9488 теперь автоматически переводится в режим сна перед переходом ESP32 в Deep Sleep.",
-    "Верхние статусные индикаторы теперь перерисовываются только при изменении своих значений.",
-    "Экран Local-only теперь обновляет только изменившиеся данные вместо полной перерисовки области.",
-    "Уменьшено количество временных объектов String для более эффективного использования памяти.",
-    "Оптимизирована отрисовка TFT-дисплея для уменьшения количества лишних обновлений экрана.",
-    "Повышена отзывчивость интерфейса.",
-    "Выполнены дополнительные оптимизации производительности и повышена общая стабильность работы."
+    "Установлен увеличенный 4-дюймовый дисплей ILI9488 480×320 с переработанным интерфейсом.",
+    "Улучшена работа тачскрина: повышена надёжность обнаружения нажатий и добавлена поддержка аппаратного прерывания.",
+    "BME280 заменён на отдельные датчики AHT20 и BMP280 для измерения температуры, влажности и атмосферного давления.",
+    "Добавлен контроль температуры внутри корпуса с помощью 10K NTC-термистора.",
+    "Добавлено управление питанием датчика освещённости для снижения лишнего энергопотребления.",
+    "Сохранены и дополнительно интегрированы существующие оптимизации энергопотребления и режимов сна."
   ]
 },
   "build": {
