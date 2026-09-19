@@ -31,27 +31,27 @@
       }
     },
 "ESP32_ILI9488_TFT4": {
-"version": "3.0.0",
+"version": "3.0.1",
 "summary": {
-  "en": "Major V3 update with a new 4.0-inch display, improved touch experience, new environmental sensors and additional temperature monitoring.",
-  "ru": "Крупное обновление V3 с новым 4-дюймовым дисплеем, улучшенной работой тачскрина, новыми датчиками окружающей среды и дополнительным контролем температуры."
+  "en": "Improved the V3 interface with a more compact landscape layout and added the new Auto Dim brightness feature.",
+  "ru": "Улучшен интерфейс V3 с более компактной альбомной компоновкой и добавлена новая функция автоматического затемнения подсветки."
 },
 "notes": {
   "en": [
-    "Upgraded to a larger 4.0-inch 480×320 ILI9488 display with a redesigned interface.",
-    "Improved touch functionality with more reliable touch detection and support for hardware touch interrupts.",
-    "Replaced the BME280 with separate AHT20 and BMP280 sensors for temperature, humidity and air pressure measurements.",
-    "Added internal enclosure temperature monitoring using a 10K NTC thermistor.",
-    "Added power control for the light sensor to reduce unnecessary energy consumption.",
-    "Retained and further integrated the existing battery-saving and sleep optimizations for improved efficiency."
+    "Added enclosure temperature display to Device Info and improved the landscape layout to fit more information.",
+    "Refined the Home screen layout, spacing, text sizes and weather/moon icons for better use of the 480×320 display.",
+    "Improved the Control page with Auto Dim and Brightness controls and a more compact landscape layout.",
+    "Added a dedicated Auto Dim section to the web interface with configurable timeout and dimmed brightness.",
+    "Auto Dim can be enabled or disabled independently of Night Mode and dims only the TFT backlight without entering sleep or disabling Wi-Fi.",
+    "Touching the screen immediately restores the previous brightness."
   ],
   "ru": [
-    "Установлен увеличенный 4-дюймовый дисплей ILI9488 480×320 с переработанным интерфейсом.",
-    "Улучшена работа тачскрина: повышена надёжность обнаружения нажатий и добавлена поддержка аппаратного прерывания.",
-    "BME280 заменён на отдельные датчики AHT20 и BMP280 для измерения температуры, влажности и атмосферного давления.",
-    "Добавлен контроль температуры внутри корпуса с помощью 10K NTC-термистора.",
-    "Добавлено управление питанием датчика освещённости для снижения лишнего энергопотребления.",
-    "Сохранены и дополнительно интегрированы существующие оптимизации энергопотребления и режимов сна."
+    "В Device Info добавлено отображение температуры внутри корпуса, а альбомная компоновка улучшена для размещения большего количества информации.",
+    "Оптимизирован главный экран: улучшены расположение элементов, отступы, размеры текста и иконок погоды и луны для эффективного использования дисплея 480×320.",
+    "Обновлена страница Control: добавлены настройки Auto Dim и Brightness, а альбомная компоновка стала более компактной.",
+    "В веб-интерфейс добавлен отдельный раздел Auto Dim с настройкой времени ожидания и уровня затемнения.",
+    "Auto Dim работает независимо от Night Mode и затемняет только подсветку TFT, не переводя ESP32 в режим сна и не отключая Wi-Fi.",
+    "При касании экрана исходная яркость сразу восстанавливается."
   ]
 },
   "build": {
