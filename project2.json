@@ -56,7 +56,7 @@
 },
   "build": {
     "chipFamily": "ESP32",
-    "path": "https://unknownvhhv.github.io/SmartFrame/bin/esp32-ili9488_tft3.5/firmware.bin"
+    "path": "https://unknownvhhv.github.io/SmartFrame/bin/esp32-ili9488_tft4/firmware.bin"
   }
 }
 }
