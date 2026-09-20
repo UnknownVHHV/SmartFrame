@@ -31,27 +31,29 @@
       }
     },
 "ESP32_ILI9488_TFT4": {
-"version": "3.0.1",
+"version": "3.0.2",
 "summary": {
-  "en": "Improved the V3 interface with a more compact landscape layout and added the new Auto Dim brightness feature.",
-  "ru": "Улучшен интерфейс V3 с более компактной альбомной компоновкой и добавлена новая функция автоматического затемнения подсветки."
+  "en": "Refined the V3 interface, improved brightness control and expanded display management with a dedicated Firmware page.",
+  "ru": "Доработан интерфейс V3, улучшено управление яркостью и добавлена отдельная страница Firmware для управления обновлениями."
 },
 "notes": {
   "en": [
-    "Added enclosure temperature display to Device Info and improved the landscape layout to fit more information.",
-    "Refined the Home screen layout, spacing, text sizes and weather/moon icons for better use of the 480×320 display.",
-    "Improved the Control page with Auto Dim and Brightness controls and a more compact landscape layout.",
-    "Added a dedicated Auto Dim section to the web interface with configurable timeout and dimmed brightness.",
-    "Auto Dim can be enabled or disabled independently of Night Mode and dims only the TFT backlight without entering sleep or disabling Wi-Fi.",
-    "Touching the screen immediately restores the previous brightness."
+    "Refined the Home screen layout with improved alignment, spacing and sizing of weather and moon information.",
+    "Improved the Today screen with better-sized and repositioned weather icons.",
+    "Optimized Device Info to fit all available information cleanly without overlapping the lower system area.",
+    "Redesigned the Control page with a more compact and organized set of device controls.",
+    "Added a dedicated Firmware page with update status, version information and firmware update controls.",
+    "Improved manual brightness control and automatic brightness adjustment from the light sensor.",
+    "Improved Auto Dim behavior with smoother brightness handling and more consistent interaction with touch and other brightness modes."
   ],
   "ru": [
-    "В Device Info добавлено отображение температуры внутри корпуса, а альбомная компоновка улучшена для размещения большего количества информации.",
-    "Оптимизирован главный экран: улучшены расположение элементов, отступы, размеры текста и иконок погоды и луны для эффективного использования дисплея 480×320.",
-    "Обновлена страница Control: добавлены настройки Auto Dim и Brightness, а альбомная компоновка стала более компактной.",
-    "В веб-интерфейс добавлен отдельный раздел Auto Dim с настройкой времени ожидания и уровня затемнения.",
-    "Auto Dim работает независимо от Night Mode и затемняет только подсветку TFT, не переводя ESP32 в режим сна и не отключая Wi-Fi.",
-    "При касании экрана исходная яркость сразу восстанавливается."
+    "Доработана компоновка главного экрана: улучшены выравнивание, отступы и размеры информации о погоде и луне.",
+    "Улучшен экран Today: иконки погоды увеличены и немного перемещены для более аккуратной компоновки.",
+    "Оптимизирован Device Info, чтобы вся информация корректно помещалась на экране без перекрытия нижней системной области.",
+    "Полностью доработана страница Control с более компактным и организованным набором элементов управления.",
+    "Добавлена отдельная страница Firmware с информацией о версии, статусе обновления и управлением обновлением прошивки.",
+    "Улучшено ручное управление яркостью и автоматическая регулировка яркости по датчику освещённости.",
+    "Улучшена работа Auto Dim: повышена плавность изменения яркости и согласованность с touch и другими режимами управления яркостью."
   ]
 },
   "build": {
