@@ -2,34 +2,36 @@
   "name": "SmartFrame",
   "manifestVersion": 1,
   "devices": {
-    "ESP8266_ILI9488_TFT4_V2": {
-    "version": "1.9.0",
-    "summary": {
-    "en": "Restored weather forecasts and improved memory usage, web settings and overall stability.",
-    "ru": "Восстановлен прогноз погоды, улучшены использование памяти, веб-настройки и стабильность работы."
+  "ESP8266_ILI9488_TFT4_V2": {
+  "version": "1.9.2",
+  "summary": {
+    "en": "Test update with new display pages, Auto Dim, enhanced navigation and an improved OTA interface.",
+    "ru": "Тестовое обновление с новыми экранами, автозатемнением, улучшенной навигацией и интерфейсом OTA."
   },
   "notes": {
     "en": [
-      "Restored current weather and the three-day forecast.",
-      "Significantly reduced memory usage for more reliable operation.",
-      "Improved weather updates and handling of connection errors.",
-      "Improved forecast caching and restored saved data after restart.",
-      "Restored access to Wi-Fi and weather service settings in the web interface.",
-      "Improved diagnostics, Snapshot and log viewing.",
-      "Reduced screen flashing when adjusting brightness and schedules.",
-      "Improved secure connections for weather services and OTA updates.",
-      "Fixed additional interface and stability issues."
+      "Added the Today, Control and Firmware screens.",
+      "Expanded Device Info with additional memory and OTA information.",
+      "Improved touchscreen navigation between screens.",
+      "Added Auto Dim with configurable brightness and inactivity timeout.",
+      "Added firmware update checking and release notes on the display.",
+      "Added OTA installation screen with real-time progress and error reporting.",
+      "Improved weather and UV index handling.",
+      "Optimized RAM and Flash usage.",
+      "Improved display rendering and system responsiveness.",
+      "Experimental release for testing new functionality."
     ],
     "ru": [
-      "Восстановлены текущая погода и прогноз на три дня.",
-      "Значительно снижено использование памяти для более надёжной работы.",
-      "Улучшены обновление погоды и обработка ошибок соединения.",
-      "Улучшено сохранение прогноза и восстановление данных после перезагрузки.",
-      "В веб-интерфейсе восстановлен доступ к настройкам Wi-Fi и погодных сервисов.",
-      "Улучшены диагностика, Snapshot и просмотр логов.",
-      "Уменьшено мигание экрана при настройке яркости и расписания.",
-      "Улучшена защита соединений с погодными сервисами и при OTA-обновлениях.",
-      "Исправлены прочие ошибки интерфейса и стабильности."
+      "Добавлены экраны Today, Control и Firmware.",
+      "Расширена информация об устройстве, памяти и доступном месте для OTA.",
+      "Улучшена сенсорная навигация между экранами.",
+      "Добавлено автоматическое затемнение с настройкой яркости и времени бездействия.",
+      "Добавлена проверка обновлений и просмотр их описания на дисплее.",
+      "Добавлен экран установки OTA с отображением прогресса и ошибок.",
+      "Улучшена обработка погодных данных и UV-индекса.",
+      "Оптимизировано использование оперативной и Flash-памяти.",
+      "Улучшена отрисовка дисплея и отзывчивость системы.",
+      "Экспериментальная версия для тестирования новых функций."
     ]
   },
   "build": {
