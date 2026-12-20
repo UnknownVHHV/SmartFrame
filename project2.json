@@ -3,33 +3,39 @@
   "manifestVersion": 1,
   "devices": {
   "ESP8266_ILI9488_TFT4_V2": {
-  "version": "1.9.3",
+  "version": "1.9.4",
   "summary": {
-    "en": "Improved OTA updates, touchscreen navigation, display rendering and weather synchronization.",
-    "ru": "Улучшены OTA-обновления, сенсорное управление, отрисовка экрана и синхронизация погоды."
+    "en": "Russian TFT localization, transparent weather icons, improved OTA and optimized display rendering.",
+    "ru": "Русификация TFT, прозрачные погодные иконки, улучшенные OTA и отрисовка дисплея."
   },
   "notes": {
     "en": [
-      "Expanded the Firmware section in the web interface.",
-      "Improved update checking and firmware version information.",
-      "Improved OTA installation and progress reporting.",
-      "Improved touchscreen responsiveness and page navigation.",
-      "Refined the Control and Firmware screens.",
-      "Improved startup screen rendering and data synchronization.",
-      "Improved weather and UV index handling.",
-      "Reorganized Night Mode settings.",
-      "General stability and performance improvements."
+      "Added Russian and English localization for the TFT interface.",
+      "Synchronized display and web interface language settings.",
+      "Introduced transparent weather icons with dynamic scaling.",
+      "Improved weather icon compatibility with color themes.",
+      "Optimized display rendering to reduce unnecessary redraws.",
+      "Improved hourly forecast layout and temperature formatting.",
+      "Added firmware installation through the web interface.",
+      "Synchronized OTA progress between the display and browser.",
+      "Redesigned the firmware installation screen.",
+      "Improved Weatherbit UV update scheduling.",
+      "Added extended OTA restart diagnostics.",
+      "Optimized graphics resources and memory usage."
     ],
     "ru": [
-      "Расширен раздел Firmware в веб-интерфейсе.",
-      "Улучшена проверка обновлений и отображение версии прошивки.",
-      "Улучшена установка OTA-обновлений и отображение прогресса.",
-      "Улучшены отзывчивость сенсора и навигация между экранами.",
-      "Доработаны интерфейсы Control и Firmware.",
-      "Улучшены отрисовка при запуске и синхронизация данных.",
-      "Улучшена обработка погодных данных и UV-индекса.",
-      "Переработана организация настроек ночного режима.",
-      "Общие улучшения стабильности и производительности."
+      "Добавлена поддержка русского и английского языков на TFT.",
+      "Синхронизированы настройки языка дисплея и веб-интерфейса.",
+      "Добавлены прозрачные погодные иконки с масштабированием.",
+      "Улучшена совместимость погодных иконок с цветовыми темами.",
+      "Оптимизирована отрисовка дисплея и сокращено количество перерисовок.",
+      "Улучшено оформление почасового прогноза и температуры.",
+      "Добавлена установка прошивки через веб-интерфейс.",
+      "Синхронизирован прогресс OTA между дисплеем и браузером.",
+      "Переработан экран установки прошивки.",
+      "Улучшено расписание обновления UV-индекса Weatherbit.",
+      "Расширена диагностика перезагрузок при OTA.",
+      "Оптимизированы графические ресурсы и потребление памяти."
     ]
   },
   "build": {
