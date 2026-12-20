@@ -3,7 +3,7 @@
   "manifestVersion": 1,
   "devices": {
   "ESP8266_ILI9488_TFT4_V2": {
-  "version": "1.9.4",
+  "version": "1.9.5",
   "summary": {
     "en": "Russian TFT localization, transparent weather icons, improved OTA and optimized display rendering.",
     "ru": "Русификация TFT, прозрачные погодные иконки, улучшенные OTA и отрисовка дисплея."
