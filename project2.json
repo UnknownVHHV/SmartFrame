@@ -3,39 +3,33 @@
   "manifestVersion": 1,
   "devices": {
   "ESP8266_ILI9488_TFT4_V2": {
-  "version": "1.9.55",
+  "version": "1.9.56",
   "summary": {
-    "en": "Russian TFT localization, transparent weather icons, improved OTA and optimized display rendering.",
-    "ru": "Русификация TFT, прозрачные погодные иконки, улучшенные OTA и отрисовка дисплея."
+    "en": "Improved OTA compatibility, administrator recovery security, night wake-up and interface organization.",
+    "ru": "Улучшены совместимость OTA, безопасность восстановления доступа, ночное пробуждение и интерфейс."
   },
   "notes": {
     "en": [
-      "Added Russian and English localization for the TFT interface.",
-      "Synchronized display and web interface language settings.",
-      "Introduced transparent weather icons with dynamic scaling.",
-      "Improved weather icon compatibility with color themes.",
-      "Optimized display rendering to reduce unnecessary redraws.",
-      "Improved hourly forecast layout and temperature formatting.",
-      "Added firmware installation through the web interface.",
-      "Synchronized OTA progress between the display and browser.",
-      "Redesigned the firmware installation screen.",
-      "Improved Weatherbit UV update scheduling.",
-      "Added extended OTA restart diagnostics.",
-      "Optimized graphics resources and memory usage."
+      "Fixed firmware model and version validation during OTA.",
+      "Optimized network connections during firmware updates.",
+      "Improved OTA error and restart diagnostics.",
+      "Added PIN-protected administrator password recovery.",
+      "Added configurable touch wake-up in Night Mode.",
+      "Improved startup screen appearance and behavior.",
+      "Improved Wi-Fi and OTA status indicators.",
+      "Reorganized web interface and system information.",
+      "General stability and memory optimizations."
     ],
     "ru": [
-      "Добавлена поддержка русского и английского языков на TFT.",
-      "Синхронизированы настройки языка дисплея и веб-интерфейса.",
-      "Добавлены прозрачные погодные иконки с масштабированием.",
-      "Улучшена совместимость погодных иконок с цветовыми темами.",
-      "Оптимизирована отрисовка дисплея и сокращено количество перерисовок.",
-      "Улучшено оформление почасового прогноза и температуры.",
-      "Добавлена установка прошивки через веб-интерфейс.",
-      "Синхронизирован прогресс OTA между дисплеем и браузером.",
-      "Переработан экран установки прошивки.",
-      "Улучшено расписание обновления UV-индекса Weatherbit.",
-      "Расширена диагностика перезагрузок при OTA.",
-      "Оптимизированы графические ресурсы и потребление памяти."
+      "Исправлена проверка модели и версии прошивки при OTA.",
+      "Оптимизированы сетевые соединения при обновлении прошивки.",
+      "Улучшена диагностика ошибок OTA и перезагрузок.",
+      "Добавлена защита восстановления пароля администратора PIN-кодом.",
+      "Добавлено настраиваемое пробуждение касанием в ночном режиме.",
+      "Улучшены оформление и поведение стартового экрана.",
+      "Улучшены индикаторы Wi-Fi и OTA.",
+      "Переработана организация веб-интерфейса и системной информации.",
+      "Общие улучшения стабильности и использования памяти."
     ]
   },
   "build": {
