@@ -3,7 +3,7 @@
   "manifestVersion": 1,
   "devices": {
     "ESP8266_ILI9488_TFT4_V2": {
-    "version": "1.9.1",
+    "version": "1.9.0",
     "summary": {
     "en": "Restored weather forecasts and improved memory usage, web settings and overall stability.",
     "ru": "Восстановлен прогноз погоды, улучшены использование памяти, веб-настройки и стабильность работы."
