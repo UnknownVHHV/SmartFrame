@@ -3,35 +3,33 @@
   "manifestVersion": 1,
   "devices": {
   "ESP8266_ILI9488_TFT4_V2": {
-  "version": "1.9.2",
+  "version": "1.9.3",
   "summary": {
-    "en": "Test update with new display pages, Auto Dim, enhanced navigation and an improved OTA interface.",
-    "ru": "Тестовое обновление с новыми экранами, автозатемнением, улучшенной навигацией и интерфейсом OTA."
+    "en": "Improved OTA updates, touchscreen navigation, display rendering and weather synchronization.",
+    "ru": "Улучшены OTA-обновления, сенсорное управление, отрисовка экрана и синхронизация погоды."
   },
   "notes": {
     "en": [
-      "Added the Today, Control and Firmware screens.",
-      "Expanded Device Info with additional memory and OTA information.",
-      "Improved touchscreen navigation between screens.",
-      "Added Auto Dim with configurable brightness and inactivity timeout.",
-      "Added firmware update checking and release notes on the display.",
-      "Added OTA installation screen with real-time progress and error reporting.",
+      "Expanded the Firmware section in the web interface.",
+      "Improved update checking and firmware version information.",
+      "Improved OTA installation and progress reporting.",
+      "Improved touchscreen responsiveness and page navigation.",
+      "Refined the Control and Firmware screens.",
+      "Improved startup screen rendering and data synchronization.",
       "Improved weather and UV index handling.",
-      "Optimized RAM and Flash usage.",
-      "Improved display rendering and system responsiveness.",
-      "Experimental release for testing new functionality."
+      "Reorganized Night Mode settings.",
+      "General stability and performance improvements."
     ],
     "ru": [
-      "Добавлены экраны Today, Control и Firmware.",
-      "Расширена информация об устройстве, памяти и доступном месте для OTA.",
-      "Улучшена сенсорная навигация между экранами.",
-      "Добавлено автоматическое затемнение с настройкой яркости и времени бездействия.",
-      "Добавлена проверка обновлений и просмотр их описания на дисплее.",
-      "Добавлен экран установки OTA с отображением прогресса и ошибок.",
+      "Расширен раздел Firmware в веб-интерфейсе.",
+      "Улучшена проверка обновлений и отображение версии прошивки.",
+      "Улучшена установка OTA-обновлений и отображение прогресса.",
+      "Улучшены отзывчивость сенсора и навигация между экранами.",
+      "Доработаны интерфейсы Control и Firmware.",
+      "Улучшены отрисовка при запуске и синхронизация данных.",
       "Улучшена обработка погодных данных и UV-индекса.",
-      "Оптимизировано использование оперативной и Flash-памяти.",
-      "Улучшена отрисовка дисплея и отзывчивость системы.",
-      "Экспериментальная версия для тестирования новых функций."
+      "Переработана организация настроек ночного режима.",
+      "Общие улучшения стабильности и производительности."
     ]
   },
   "build": {
