@@ -3,33 +3,51 @@
   "manifestVersion": 1,
   "devices": {
   "ESP8266_ILI9488_TFT4_V2": {
-  "version": "1.9.56",
+  "version": "1.10.0",
   "summary": {
-    "en": "Improved OTA compatibility, administrator recovery security, night wake-up and interface organization.",
-    "ru": "Улучшены совместимость OTA, безопасность восстановления доступа, ночное пробуждение и интерфейс."
+    "en": "Major SmartFrame update with new screens, Russian localization, improved OTA, security and stability.",
+    "ru": "Масштабное обновление SmartFrame: новые экраны, русский язык, улучшенные OTA, безопасность и стабильность."
   },
   "notes": {
     "en": [
-      "Fixed firmware model and version validation during OTA.",
-      "Optimized network connections during firmware updates.",
-      "Improved OTA error and restart diagnostics.",
+      "Added Today, Control and Firmware screens.",
+      "Redesigned display navigation and interface elements.",
+      "Added full Russian and English display localization.",
+      "Added transparent scalable weather icons with theme support.",
+      "Improved current weather, hourly and three-day forecasts.",
+      "Improved Weatherbit UV retrieval, caching and request scheduling.",
+      "Added Auto Dim and configurable night-time touch wake-up.",
+      "Added automatic startup countdown with touch skip.",
+      "Redesigned web interface and firmware management.",
+      "Added OTA installation from the display and browser with synchronized progress.",
+      "Improved firmware validation and automatic update checks.",
+      "Expanded administrator tools and system diagnostics.",
+      "Added restricted diagnostic file manager.",
       "Added PIN-protected administrator password recovery.",
-      "Added configurable touch wake-up in Night Mode.",
-      "Improved startup screen appearance and behavior.",
-      "Improved Wi-Fi and OTA status indicators.",
-      "Reorganized web interface and system information.",
-      "General stability and memory optimizations."
+      "Improved TLS verification and access control.",
+      "Improved touchscreen calibration and responsiveness.",
+      "Optimized RAM usage, network operations and partial screen rendering.",
+      "Improved error handling and overall system reliability."
     ],
     "ru": [
-      "Исправлена проверка модели и версии прошивки при OTA.",
-      "Оптимизированы сетевые соединения при обновлении прошивки.",
-      "Улучшена диагностика ошибок OTA и перезагрузок.",
-      "Добавлена защита восстановления пароля администратора PIN-кодом.",
-      "Добавлено настраиваемое пробуждение касанием в ночном режиме.",
-      "Улучшены оформление и поведение стартового экрана.",
-      "Улучшены индикаторы Wi-Fi и OTA.",
-      "Переработана организация веб-интерфейса и системной информации.",
-      "Общие улучшения стабильности и использования памяти."
+      "Добавлены экраны Today, Control и Firmware.",
+      "Переработаны навигация и оформление интерфейса дисплея.",
+      "Добавлена полная русская и английская локализация дисплея.",
+      "Добавлены прозрачные масштабируемые погодные иконки с поддержкой цветовых тем.",
+      "Улучшены текущая погода, почасовой и трёхдневный прогнозы.",
+      "Улучшены получение UV-индекса Weatherbit, кэширование и расписание запросов.",
+      "Добавлены Auto Dim и настраиваемое пробуждение касанием в ночном режиме.",
+      "Добавлен автоматический обратный отсчёт при запуске с возможностью пропуска касанием.",
+      "Переработаны веб-интерфейс и управление прошивкой.",
+      "Добавлена установка OTA с дисплея и из браузера с синхронным отображением прогресса.",
+      "Улучшены проверка образа прошивки и автоматический поиск обновлений.",
+      "Расширены административные инструменты и системная диагностика.",
+      "Добавлен защищённый файловый менеджер диагностических отчётов.",
+      "Добавлено восстановление административного пароля с защитой PIN-кодом.",
+      "Улучшены проверка TLS и разграничение прав доступа.",
+      "Улучшены калибровка и отзывчивость сенсорного экрана.",
+      "Оптимизированы использование RAM, сетевые операции и частичная отрисовка экрана.",
+      "Улучшены обработка ошибок и общая надёжность системы."
     ]
   },
   "build": {
