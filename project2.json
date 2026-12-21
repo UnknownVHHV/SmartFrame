@@ -3,27 +3,31 @@
   "manifestVersion": 1,
   "devices": {
   "ESP8266_ILI9488_TFT4_V2": {
-"version": "1.10.2",
+"version": "1.10.3",
 "summary": {
-  "en": "Improved OTA reliability, TLS session handling and startup screen readability.",
-  "ru": "Улучшены надёжность OTA, работа TLS и читаемость стартового экрана."
+  "en": "Wi-Fi configuration without reboot, clearer login instructions and a cleaner Home screen.",
+  "ru": "Настройка Wi-Fi без перезагрузки, понятные инструкции входа и улучшенный главный экран."
 },
 "notes": {
   "en": [
-    "Added TLS session resumption for OTA downloads.",
-    "Optimized backlight operation during firmware updates.",
-    "Improved OTA watchdog diagnostics.",
-    "Increased startup message and warning font sizes.",
-    "Extended startup countdown to 40 seconds when warnings are present.",
-    "Improved Wi-Fi setup instructions and terminology."
+    "Added Wi-Fi configuration without device reboot.",
+    "Improved fallback access point and network recovery.",
+    "Added automatic network service recovery after reconnection.",
+    "Deferred Wi-Fi reconfiguration during OTA updates.",
+    "Clarified Wi-Fi and web interface login password usage.",
+    "Added access point information to Device Info.",
+    "Simplified connection status on the Home screen.",
+    "Improved weather and UV status text readability."
   ],
   "ru": [
-    "Добавлено возобновление TLS-сессии при загрузке OTA.",
-    "Оптимизирована работа подсветки во время обновления прошивки.",
-    "Улучшена диагностика Watchdog при OTA.",
-    "Увеличены шрифты стартовых сообщений и предупреждений.",
-    "Увеличено время ожидания до 40 секунд при наличии предупреждений.",
-    "Улучшены инструкции и терминология настройки Wi-Fi."
+    "Добавлено применение настроек Wi-Fi без перезагрузки.",
+    "Улучшена работа резервной точки доступа и восстановление связи.",
+    "Добавлено автоматическое восстановление сетевых сервисов после переподключения.",
+    "Изменение настроек Wi-Fi откладывается во время OTA.",
+    "Уточнено назначение пароля Wi-Fi и входа в веб-интерфейс.",
+    "Добавлена информация о точке доступа в раздел «Устройство».",
+    "Упрощена индикация подключения на главном экране.",
+    "Улучшена читаемость погодных статусов и UV."
   ]
   },
   "build": {
