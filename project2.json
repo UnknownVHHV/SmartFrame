@@ -3,31 +3,29 @@
   "manifestVersion": 1,
   "devices": {
   "ESP8266_ILI9488_TFT4_V2": {
-"version": "1.10.3",
+"version": "1.10.4",
 "summary": {
-  "en": "Wi-Fi configuration without reboot, clearer login instructions and a cleaner Home screen.",
-  "ru": "Настройка Wi-Fi без перезагрузки, понятные инструкции входа и улучшенный главный экран."
+  "en": "Improved fallback access point stability, Wi-Fi recovery and network diagnostics.",
+  "ru": "Улучшены стабильность точки доступа, восстановление Wi-Fi и сетевая диагностика."
 },
 "notes": {
   "en": [
-    "Added Wi-Fi configuration without device reboot.",
-    "Improved fallback access point and network recovery.",
-    "Added automatic network service recovery after reconnection.",
-    "Deferred Wi-Fi reconfiguration during OTA updates.",
-    "Clarified Wi-Fi and web interface login password usage.",
-    "Added access point information to Device Info.",
-    "Simplified connection status on the Home screen.",
-    "Improved weather and UV status text readability."
+    "Improved fallback access point stability.",
+    "Added AP-only mode when home Wi-Fi is unavailable.",
+    "Prevented automatic reconnection attempts while AP clients are connected.",
+    "Added a 30-second reconnection delay after AP clients disconnect.",
+    "Added a Forget Home Network action.",
+    "Expanded access point and DHCP diagnostics.",
+    "Simplified the web interface."
   ],
   "ru": [
-    "Добавлено применение настроек Wi-Fi без перезагрузки.",
-    "Улучшена работа резервной точки доступа и восстановление связи.",
-    "Добавлено автоматическое восстановление сетевых сервисов после переподключения.",
-    "Изменение настроек Wi-Fi откладывается во время OTA.",
-    "Уточнено назначение пароля Wi-Fi и входа в веб-интерфейс.",
-    "Добавлена информация о точке доступа в раздел «Устройство».",
-    "Упрощена индикация подключения на главном экране.",
-    "Улучшена читаемость погодных статусов и UV."
+    "Улучшена стабильность резервной точки доступа.",
+    "Добавлен режим только AP при недоступности домашней сети.",
+    "Приостановлены автоматические переподключения при наличии клиентов AP.",
+    "Добавлена задержка 30 секунд после отключения клиентов AP.",
+    "Добавлена функция «Забыть домашнюю сеть».",
+    "Расширена диагностика точки доступа и DHCP.",
+    "Упрощён веб-интерфейс."
   ]
   },
   "build": {
