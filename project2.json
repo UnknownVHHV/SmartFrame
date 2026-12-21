@@ -3,52 +3,34 @@
   "manifestVersion": 1,
   "devices": {
   "ESP8266_ILI9488_TFT4_V2": {
-  "version": "1.10.0",
-  "summary": {
-    "en": "Major SmartFrame update with new screens, Russian localization, improved OTA, security and stability.",
-    "ru": "Масштабное обновление SmartFrame: новые экраны, русский язык, улучшенные OTA, безопасность и стабильность."
-  },
-  "notes": {
-    "en": [
-      "Added Today, Control and Firmware screens.",
-      "Redesigned display navigation and interface elements.",
-      "Added full Russian and English display localization.",
-      "Added transparent scalable weather icons with theme support.",
-      "Improved current weather, hourly and three-day forecasts.",
-      "Improved Weatherbit UV retrieval, caching and request scheduling.",
-      "Added Auto Dim and configurable night-time touch wake-up.",
-      "Added automatic startup countdown with touch skip.",
-      "Redesigned web interface and firmware management.",
-      "Added OTA installation from the display and browser with synchronized progress.",
-      "Improved firmware validation and automatic update checks.",
-      "Expanded administrator tools and system diagnostics.",
-      "Added restricted diagnostic file manager.",
-      "Added PIN-protected administrator password recovery.",
-      "Improved TLS verification and access control.",
-      "Improved touchscreen calibration and responsiveness.",
-      "Optimized RAM usage, network operations and partial screen rendering.",
-      "Improved error handling and overall system reliability."
-    ],
-    "ru": [
-      "Добавлены экраны Today, Control и Firmware.",
-      "Переработаны навигация и оформление интерфейса дисплея.",
-      "Добавлена полная русская и английская локализация дисплея.",
-      "Добавлены прозрачные масштабируемые погодные иконки с поддержкой цветовых тем.",
-      "Улучшены текущая погода, почасовой и трёхдневный прогнозы.",
-      "Улучшены получение UV-индекса Weatherbit, кэширование и расписание запросов.",
-      "Добавлены Auto Dim и настраиваемое пробуждение касанием в ночном режиме.",
-      "Добавлен автоматический обратный отсчёт при запуске с возможностью пропуска касанием.",
-      "Переработаны веб-интерфейс и управление прошивкой.",
-      "Добавлена установка OTA с дисплея и из браузера с синхронным отображением прогресса.",
-      "Улучшены проверка образа прошивки и автоматический поиск обновлений.",
-      "Расширены административные инструменты и системная диагностика.",
-      "Добавлен защищённый файловый менеджер диагностических отчётов.",
-      "Добавлено восстановление административного пароля с защитой PIN-кодом.",
-      "Улучшены проверка TLS и разграничение прав доступа.",
-      "Улучшены калибровка и отзывчивость сенсорного экрана.",
-      "Оптимизированы использование RAM, сетевые операции и частичная отрисовка экрана.",
-      "Улучшены обработка ошибок и общая надёжность системы."
-    ]
+"version": "1.10.1",
+"summary": {
+  "en": "Improved error handling, Wi-Fi recovery, startup diagnostics and weather service reliability.",
+  "ru": "Улучшены обработка ошибок, восстановление Wi-Fi, диагностика запуска и работа погодных сервисов."
+},
+"notes": {
+  "en": [
+    "Improved Wi-Fi connection failure handling.",
+    "Added automatic fallback access point recovery.",
+    "Added Wi-Fi setup instructions on the display.",
+    "Improved weather configuration and API error detection.",
+    "Improved DNS, TLS and server error reporting.",
+    "Improved cached weather data status indicators.",
+    "Fixed weather icons when observation data is unavailable.",
+    "Improved startup warnings and system readiness messages.",
+    "Improved consistency between display and web interface diagnostics."
+  ],
+  "ru": [
+    "Улучшена обработка ошибок подключения Wi-Fi.",
+    "Добавлено автоматическое восстановление резервной точки доступа.",
+    "Добавлены инструкции по настройке Wi-Fi на дисплее.",
+    "Улучшено определение ошибок настроек погоды и API.",
+    "Улучшена диагностика ошибок DNS, TLS и серверов.",
+    "Улучшена индикация сохранённых погодных данных.",
+    "Исправлено отображение иконок при отсутствии погодных данных.",
+    "Улучшены предупреждения и сообщения при запуске.",
+    "Согласована диагностика на дисплее и в веб-интерфейсе."
+  ]
   },
   "build": {
     "chipFamily": "ESP8266",
