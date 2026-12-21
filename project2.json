@@ -3,33 +3,27 @@
   "manifestVersion": 1,
   "devices": {
   "ESP8266_ILI9488_TFT4_V2": {
-"version": "1.10.1",
+"version": "1.10.2",
 "summary": {
-  "en": "Improved error handling, Wi-Fi recovery, startup diagnostics and weather service reliability.",
-  "ru": "Улучшены обработка ошибок, восстановление Wi-Fi, диагностика запуска и работа погодных сервисов."
+  "en": "Improved OTA reliability, TLS session handling and startup screen readability.",
+  "ru": "Улучшены надёжность OTA, работа TLS и читаемость стартового экрана."
 },
 "notes": {
   "en": [
-    "Improved Wi-Fi connection failure handling.",
-    "Added automatic fallback access point recovery.",
-    "Added Wi-Fi setup instructions on the display.",
-    "Improved weather configuration and API error detection.",
-    "Improved DNS, TLS and server error reporting.",
-    "Improved cached weather data status indicators.",
-    "Fixed weather icons when observation data is unavailable.",
-    "Improved startup warnings and system readiness messages.",
-    "Improved consistency between display and web interface diagnostics."
+    "Added TLS session resumption for OTA downloads.",
+    "Optimized backlight operation during firmware updates.",
+    "Improved OTA watchdog diagnostics.",
+    "Increased startup message and warning font sizes.",
+    "Extended startup countdown to 40 seconds when warnings are present.",
+    "Improved Wi-Fi setup instructions and terminology."
   ],
   "ru": [
-    "Улучшена обработка ошибок подключения Wi-Fi.",
-    "Добавлено автоматическое восстановление резервной точки доступа.",
-    "Добавлены инструкции по настройке Wi-Fi на дисплее.",
-    "Улучшено определение ошибок настроек погоды и API.",
-    "Улучшена диагностика ошибок DNS, TLS и серверов.",
-    "Улучшена индикация сохранённых погодных данных.",
-    "Исправлено отображение иконок при отсутствии погодных данных.",
-    "Улучшены предупреждения и сообщения при запуске.",
-    "Согласована диагностика на дисплее и в веб-интерфейсе."
+    "Добавлено возобновление TLS-сессии при загрузке OTA.",
+    "Оптимизирована работа подсветки во время обновления прошивки.",
+    "Улучшена диагностика Watchdog при OTA.",
+    "Увеличены шрифты стартовых сообщений и предупреждений.",
+    "Увеличено время ожидания до 40 секунд при наличии предупреждений.",
+    "Улучшены инструкции и терминология настройки Wi-Fi."
   ]
   },
   "build": {
