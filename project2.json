@@ -45,30 +45,44 @@
       }
     },
 "ESP32_ILI9488_TFT4": {
-"version": "3.0.2",
-"summary": {
-  "en": "Refined the V3 interface, improved brightness control and expanded display management with a dedicated Firmware page.",
-  "ru": "Доработан интерфейс V3, улучшено управление яркостью и добавлена отдельная страница Firmware для управления обновлениями."
-},
-"notes": {
-  "en": [
-    "Refined the Home screen layout with improved alignment, spacing and sizing of weather and moon information.",
-    "Improved the Today screen with better-sized and repositioned weather icons.",
-    "Optimized Device Info to fit all available information cleanly without overlapping the lower system area.",
-    "Redesigned the Control page with a more compact and organized set of device controls.",
-    "Added a dedicated Firmware page with update status, version information and firmware update controls.",
-    "Improved manual brightness control and automatic brightness adjustment from the light sensor.",
-    "Improved Auto Dim behavior with smoother brightness handling and more consistent interaction with touch and other brightness modes."
-  ],
-  "ru": [
-    "Доработана компоновка главного экрана: улучшены выравнивание, отступы и размеры информации о погоде и луне.",
-    "Улучшен экран Today: иконки погоды увеличены и немного перемещены для более аккуратной компоновки.",
-    "Оптимизирован Device Info, чтобы вся информация корректно помещалась на экране без перекрытия нижней системной области.",
-    "Полностью доработана страница Control с более компактным и организованным набором элементов управления.",
-    "Добавлена отдельная страница Firmware с информацией о версии, статусе обновления и управлением обновлением прошивки.",
-    "Улучшено ручное управление яркостью и автоматическая регулировка яркости по датчику освещённости.",
-    "Улучшена работа Auto Dim: повышена плавность изменения яркости и согласованность с touch и другими режимами управления яркостью."
-  ]
+  "version": "3.1.0",
+  "summary": {
+    "en": "Added Russian display localization, refined the user interface, improved Weatherbit UV handling, OTA reliability, security and power management.",
+    "ru": "Добавлена русская локализация дисплея, улучшены интерфейс, обработка УФ-индекса Weatherbit, надёжность OTA, безопасность и энергосбережение."
+  },
+  "notes": {
+    "en": [
+      "Added Russian and English display localization with synchronized language settings in the web interface.",
+      "Refined the TFT interface for the 4-inch ILI9488 display, improving layout, readability and touch interaction.",
+      "Redesigned the Control and Firmware pages and improved the firmware installation screen.",
+      "Improved Weatherbit UV retrieval, persistent caching, daily request limits and connection diagnostics.",
+      "Improved OTA compatibility checks, firmware integrity validation, error handling and actual installation progress reporting.",
+      "Introduced separate user and administrator sessions with improved access control.",
+      "Added PIN-protected administrator password recovery with persistent failed-attempt limits.",
+      "Strengthened HTTPS security with mandatory TLS certificate verification.",
+      "Improved Wi-Fi configuration without restarting the device and enhanced fallback access point recovery.",
+      "Added configurable touch-to-wake functionality during Night Mode.",
+      "Expanded system diagnostics, event reporting and administrative diagnostic reports.",
+      "Optimized display rendering, touch responsiveness and memory usage.",
+      "Improved filesystem protection by preventing automatic formatting after mounting errors.",
+      "General improvements to firmware stability, security and usability."
+    ],
+    "ru": [
+      "Добавлена русская и английская локализация дисплея с синхронизацией языка веб-интерфейса.",
+      "Доработан интерфейс TFT для 4-дюймового дисплея ILI9488: улучшены компоновка, читаемость и сенсорное управление.",
+      "Обновлено оформление страниц Control и Firmware, улучшен экран установки прошивки.",
+      "Улучшены получение УФ-индекса Weatherbit, сохранение кэша, контроль суточной квоты и диагностика соединения.",
+      "Улучшены проверка совместимости и целостности прошивки, обработка ошибок OTA и отображение фактического прогресса установки.",
+      "Добавлено разделение пользовательских и административных сессий с улучшенным контролем доступа.",
+      "Добавлено восстановление административного пароля с защитой PIN-кодом и сохранением ограничения неправильных попыток.",
+      "Повышена безопасность HTTPS-соединений благодаря обязательной проверке TLS-сертификатов.",
+      "Улучшено применение настроек Wi-Fi без перезагрузки устройства и восстановление резервной точки доступа.",
+      "Добавлено настраиваемое пробуждение дисплея касанием в ночном режиме.",
+      "Расширены системная диагностика, журнал событий и административные диагностические отчёты.",
+      "Оптимизированы отрисовка дисплея, отзывчивость сенсора и использование памяти.",
+      "Улучшена защита файловой системы от потери данных при ошибках монтирования.",
+      "Общие улучшения стабильности, безопасности и удобства использования прошивки."
+    ]
 },
   "build": {
     "chipFamily": "ESP32",
