@@ -45,43 +45,43 @@
       }
     },
 "ESP32_ILI9488_TFT4": {
-  "version": "3.1.0",
+  "version": "3.1.1",
   "summary": {
-    "en": "Added Russian display localization, refined the user interface, improved Weatherbit UV handling, OTA reliability, security and power management.",
-    "ru": "Добавлена русская локализация дисплея, улучшены интерфейс, обработка УФ-индекса Weatherbit, надёжность OTA, безопасность и энергосбережение."
+    "en": "Improved web interface reliability, refined TFT layouts, added touch calibration and significantly reduced RAM usage.",
+    "ru": "Улучшены стабильность веб-интерфейса и оформление TFT, добавлена калибровка сенсора и значительно снижено потребление RAM."
   },
   "notes": {
     "en": [
-      "Added Russian and English display localization with synchronized language settings in the web interface.",
-      "Refined the TFT interface for the 4-inch ILI9488 display, improving layout, readability and touch interaction.",
-      "Redesigned the Control and Firmware pages and improved the firmware installation screen.",
-      "Improved Weatherbit UV retrieval, persistent caching, daily request limits and connection diagnostics.",
-      "Improved OTA compatibility checks, firmware integrity validation, error handling and actual installation progress reporting.",
-      "Introduced separate user and administrator sessions with improved access control.",
-      "Added PIN-protected administrator password recovery with persistent failed-attempt limits.",
-      "Strengthened HTTPS security with mandatory TLS certificate verification.",
-      "Improved Wi-Fi configuration without restarting the device and enhanced fallback access point recovery.",
-      "Added configurable touch-to-wake functionality during Night Mode.",
-      "Expanded system diagnostics, event reporting and administrative diagnostic reports.",
-      "Optimized display rendering, touch responsiveness and memory usage.",
-      "Improved filesystem protection by preventing automatic formatting after mounting errors.",
-      "General improvements to firmware stability, security and usability."
+      "Improved web interface responsiveness and reliability when changing device settings.",
+      "Fixed dynamic display of Night Mode, Auto Dim and dependent settings without manual page refresh.",
+      "Improved synchronization between multiple browser sessions.",
+      "Optimized settings storage to reduce unnecessary Flash writes.",
+      "Redesigned the event log and integrated the diagnostic Snapshot.",
+      "Expanded administrative system diagnostics, including memory, network, filesystem and Weatherbit information.",
+      "Refined Home, Today and Device Info layouts with improved spacing, alignment and readability.",
+      "Unified Control and Firmware page designs with the ESP8266 version.",
+      "Improved Russian localization, moon phase names and UTF-8 text rendering.",
+      "Improved weather icon scaling and transparency across color themes.",
+      "Added administrator-controlled four-point touch calibration without requiring a device restart.",
+      "Replaced the PNG decoder with compact indexed weather icons, reducing static RAM usage by approximately 45%.",
+      "Corrected memory fragmentation calculations and expanded heap diagnostics.",
+      "General interface, performance and reliability improvements."
     ],
     "ru": [
-      "Добавлена русская и английская локализация дисплея с синхронизацией языка веб-интерфейса.",
-      "Доработан интерфейс TFT для 4-дюймового дисплея ILI9488: улучшены компоновка, читаемость и сенсорное управление.",
-      "Обновлено оформление страниц Control и Firmware, улучшен экран установки прошивки.",
-      "Улучшены получение УФ-индекса Weatherbit, сохранение кэша, контроль суточной квоты и диагностика соединения.",
-      "Улучшены проверка совместимости и целостности прошивки, обработка ошибок OTA и отображение фактического прогресса установки.",
-      "Добавлено разделение пользовательских и административных сессий с улучшенным контролем доступа.",
-      "Добавлено восстановление административного пароля с защитой PIN-кодом и сохранением ограничения неправильных попыток.",
-      "Повышена безопасность HTTPS-соединений благодаря обязательной проверке TLS-сертификатов.",
-      "Улучшено применение настроек Wi-Fi без перезагрузки устройства и восстановление резервной точки доступа.",
-      "Добавлено настраиваемое пробуждение дисплея касанием в ночном режиме.",
-      "Расширены системная диагностика, журнал событий и административные диагностические отчёты.",
-      "Оптимизированы отрисовка дисплея, отзывчивость сенсора и использование памяти.",
-      "Улучшена защита файловой системы от потери данных при ошибках монтирования.",
-      "Общие улучшения стабильности, безопасности и удобства использования прошивки."
+      "Улучшены отзывчивость и стабильность веб-интерфейса при изменении настроек устройства.",
+      "Исправлено динамическое отображение настроек Night Mode, Auto Dim и зависимых параметров без ручного обновления страницы.",
+      "Улучшена синхронизация между несколькими браузерными сессиями.",
+      "Оптимизировано сохранение настроек для сокращения лишних записей во Flash.",
+      "Переработан журнал событий и интегрирован диагностический Snapshot.",
+      "Расширена административная диагностика системы, включая память, сеть, файловую систему и Weatherbit.",
+      "Доработано оформление Home, Today и Device Info: улучшены отступы, выравнивание и читаемость.",
+      "Дизайн страниц Control и Firmware приведён к единому стилю с версией ESP8266.",
+      "Улучшены русская локализация, названия фаз Луны и отображение текста UTF-8.",
+      "Улучшены масштабирование погодных иконок и прозрачность во всех цветовых темах.",
+      "Добавлена четырёхточечная калибровка сенсора через административный интерфейс без обязательной перезагрузки устройства.",
+      "PNG-декодер заменён компактными индексированными погодными иконками, что позволило сократить потребление статической RAM примерно на 45%.",
+      "Исправлен расчёт фрагментации памяти и расширена диагностика Heap.",
+      "Общие улучшения интерфейса, производительности и надёжности."
     ]
 },
   "build": {
