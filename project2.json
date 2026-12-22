@@ -45,7 +45,7 @@
       }
     },
 "ESP32_ILI9488_TFT4": {
-  "version": "3.1.2",
+  "version": "3.1.1",
   "summary": {
     "en": "Improved web interface reliability, refined TFT layouts, added touch calibration and significantly reduced RAM usage.",
     "ru": "Улучшены стабильность веб-интерфейса и оформление TFT, добавлена калибровка сенсора и значительно снижено потребление RAM."
