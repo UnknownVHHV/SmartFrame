@@ -45,43 +45,45 @@
       }
     },
 "ESP32_ILI9488_TFT4": {
-  "version": "3.1.1",
+  "version": "3.1.2",
   "summary": {
-    "en": "Improved web interface reliability, refined TFT layouts, added touch calibration and significantly reduced RAM usage.",
-    "ru": "Улучшены стабильность веб-интерфейса и оформление TFT, добавлена калибровка сенсора и значительно снижено потребление RAM."
+    "en": "Improved OTA management, persistent browser sessions, network recovery, battery monitoring and overall interface reliability.",
+    "ru": "Улучшены управление OTA, сохранение браузерных сессий, восстановление сетевого подключения, мониторинг аккумулятора и стабильность интерфейса."
   },
   "notes": {
     "en": [
-      "Improved web interface responsiveness and reliability when changing device settings.",
-      "Fixed dynamic display of Night Mode, Auto Dim and dependent settings without manual page refresh.",
-      "Improved synchronization between multiple browser sessions.",
-      "Optimized settings storage to reduce unnecessary Flash writes.",
-      "Redesigned the event log and integrated the diagnostic Snapshot.",
-      "Expanded administrative system diagnostics, including memory, network, filesystem and Weatherbit information.",
-      "Refined Home, Today and Device Info layouts with improved spacing, alignment and readability.",
-      "Unified Control and Firmware page designs with the ESP8266 version.",
-      "Improved Russian localization, moon phase names and UTF-8 text rendering.",
-      "Improved weather icon scaling and transparency across color themes.",
-      "Added administrator-controlled four-point touch calibration without requiring a device restart.",
-      "Replaced the PNG decoder with compact indexed weather icons, reducing static RAM usage by approximately 45%.",
-      "Corrected memory fragmentation calculations and expanded heap diagnostics.",
-      "General interface, performance and reliability improvements."
+      "Added confirmation before installing firmware updates directly from the display.",
+      "Improved OTA state management and removed outdated update descriptions after an update is withdrawn.",
+      "Reduced unnecessary screen redraws on the Firmware page and improved update progress presentation.",
+      "Improved browser authentication with persistent cookies, extended session management and activity-based renewal.",
+      "Added a restricted administrator file manager for diagnostic reports.",
+      "Reorganized administrative security, reports and system diagnostics.",
+      "Improved Night Mode settings, descriptions and interaction between touch-to-wake and deep sleep.",
+      "Simplified touch calibration with a working countdown, cancellation and preservation of previous calibration settings.",
+      "Improved Russian and English localization, text alignment and temperature formatting.",
+      "Improved fallback access point stability and automatic Wi-Fi recovery.",
+      "Expanded weather service error handling and protection of previously retrieved weather data.",
+      "Improved forecast processing and weather data invalidation when changing location.",
+      "Improved battery percentage stability with additional filtering of temporary voltage drops.",
+      "Expanded battery voltage, ADC and calibration diagnostics.",
+      "General improvements to firmware stability, security and usability."
     ],
     "ru": [
-      "Улучшены отзывчивость и стабильность веб-интерфейса при изменении настроек устройства.",
-      "Исправлено динамическое отображение настроек Night Mode, Auto Dim и зависимых параметров без ручного обновления страницы.",
-      "Улучшена синхронизация между несколькими браузерными сессиями.",
-      "Оптимизировано сохранение настроек для сокращения лишних записей во Flash.",
-      "Переработан журнал событий и интегрирован диагностический Snapshot.",
-      "Расширена административная диагностика системы, включая память, сеть, файловую систему и Weatherbit.",
-      "Доработано оформление Home, Today и Device Info: улучшены отступы, выравнивание и читаемость.",
-      "Дизайн страниц Control и Firmware приведён к единому стилю с версией ESP8266.",
-      "Улучшены русская локализация, названия фаз Луны и отображение текста UTF-8.",
-      "Улучшены масштабирование погодных иконок и прозрачность во всех цветовых темах.",
-      "Добавлена четырёхточечная калибровка сенсора через административный интерфейс без обязательной перезагрузки устройства.",
-      "PNG-декодер заменён компактными индексированными погодными иконками, что позволило сократить потребление статической RAM примерно на 45%.",
-      "Исправлен расчёт фрагментации памяти и расширена диагностика Heap.",
-      "Общие улучшения интерфейса, производительности и надёжности."
+      "Добавлено подтверждение установки обновления прошивки непосредственно с дисплея.",
+      "Улучшено управление состояниями OTA и устранено сохранение устаревшего описания после отзыва обновления.",
+      "Сокращены лишние перерисовки страницы Firmware и улучшено отображение прогресса установки.",
+      "Улучшена авторизация в браузере: добавлено сохранение сессий через cookies и продление срока действия при активности.",
+      "Добавлен ограниченный административный файловый менеджер для диагностических отчётов.",
+      "Реорганизованы административные разделы безопасности, отчётов и системной диагностики.",
+      "Улучшены настройки и описания ночного режима, а также взаимодействие пробуждения касанием и глубокого сна.",
+      "Упрощена калибровка сенсора: исправлен обратный отсчёт, добавлена отмена и сохранение предыдущих параметров при неудачной калибровке.",
+      "Улучшены русская и английская локализация, выравнивание текста и формат отображения температуры.",
+      "Повышена стабильность резервной точки доступа и улучшено автоматическое восстановление Wi-Fi.",
+      "Расширена обработка ошибок погодных сервисов и защита ранее полученных достоверных данных.",
+      "Улучшена обработка прогноза и обновление погодных данных при смене местоположения.",
+      "Повышена стабильность отображения заряда аккумулятора благодаря дополнительной фильтрации кратковременных просадок напряжения.",
+      "Расширена диагностика напряжения аккумулятора, ADC и калибровочных параметров.",
+      "Общие улучшения стабильности, безопасности и удобства использования прошивки."
     ]
 },
   "build": {
