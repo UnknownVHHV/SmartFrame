@@ -47,39 +47,33 @@
 "ESP32_ILI9488_TFT4": {
   "version": "3.1.2",
   "summary": {
-    "en": "Improved OTA management, persistent browser sessions, network recovery, battery monitoring and overall interface reliability.",
-    "ru": "Улучшены управление OTA, сохранение браузерных сессий, восстановление сетевого подключения, мониторинг аккумулятора и стабильность интерфейса."
+    "en": "Improved automatic brightness, browser login, firmware updates, connectivity and overall stability.",
+    "ru": "Улучшены автояркость, авторизация, обновление прошивки, подключение к сети и стабильность."
   },
   "notes": {
     "en": [
-      "Added confirmation before installing firmware updates directly from the display.",
-      "Improved OTA state management and removed outdated update descriptions after an update is withdrawn.",
-      "Reduced unnecessary screen redraws on the Firmware page and improved update progress presentation.",
-      "Improved browser authentication with persistent cookies, extended session management and activity-based renewal.",
-      "Reorganized administrative security, reports and system diagnostics.",
-      "Improved Night Mode settings, descriptions and interaction between touch-to-wake and deep sleep.",
-      "Improved Russian and English localization, text alignment and temperature formatting.",
-      "Improved fallback access point stability and automatic Wi-Fi recovery.",
-      "Expanded weather service error handling and protection of previously retrieved weather data.",
-      "Improved forecast processing and weather data invalidation when changing location.",
-      "Improved battery percentage stability with additional filtering of temporary voltage drops.",
-      "Expanded battery voltage, ADC and calibration diagnostics.",
-      "General improvements to firmware stability, security and usability."
+      "Improved automatic brightness with smoother adaptation and lower brightness in dark environments.",
+      "Improved night mode, Auto Dim and touch wake behavior.",
+      "Browser login is now preserved after device restarts.",
+      "Added confirmation before installing firmware updates.",
+      "Improved firmware update interface and progress display.",
+      "Improved Wi-Fi reconnection and access point reliability.",
+      "Improved weather updates and handling of unavailable weather data.",
+      "Improved battery percentage stability.",
+      "Refined screen layouts, translations and web interface.",
+      "General optimizations, security improvements and bug fixes."
     ],
     "ru": [
-      "Добавлено подтверждение установки обновления прошивки непосредственно с дисплея.",
-      "Улучшено управление состояниями OTA и устранено сохранение устаревшего описания после отзыва обновления.",
-      "Сокращены лишние перерисовки страницы Firmware и улучшено отображение прогресса установки.",
-      "Улучшена авторизация в браузере: добавлено сохранение сессий через cookies и продление срока действия при активности.",
-      "Реорганизованы административные разделы безопасности, отчётов и системной диагностики.",
-      "Улучшены настройки и описания ночного режима, а также взаимодействие пробуждения касанием и глубокого сна.",
-      "Улучшены русская и английская локализация, выравнивание текста и формат отображения температуры.",
-      "Повышена стабильность резервной точки доступа и улучшено автоматическое восстановление Wi-Fi.",
-      "Расширена обработка ошибок погодных сервисов и защита ранее полученных достоверных данных.",
-      "Улучшена обработка прогноза и обновление погодных данных при смене местоположения.",
-      "Повышена стабильность отображения заряда аккумулятора благодаря дополнительной фильтрации кратковременных просадок напряжения.",
-      "Расширена диагностика напряжения аккумулятора, ADC и калибровочных параметров.",
-      "Общие улучшения стабильности, безопасности и удобства использования прошивки."
+      "Улучшена автоматическая яркость: более плавная адаптация и сильное затемнение экрана в темноте.",
+      "Улучшены ночной режим, Auto Dim и пробуждение касанием.",
+      "Авторизация в браузере сохраняется после перезагрузки устройства.",
+      "Добавлено подтверждение перед установкой обновления прошивки.",
+      "Улучшены интерфейс обновления и отображение прогресса установки.",
+      "Улучшены восстановление Wi-Fi и стабильность точки доступа.",
+      "Улучшены обновление погоды и обработка недоступных погодных данных.",
+      "Повышена стабильность отображения процента заряда аккумулятора.",
+      "Улучшены оформление экранов, переводы и веб-интерфейс.",
+      "Общая оптимизация, улучшения безопасности и исправление ошибок."
     ]
 },
   "build": {
